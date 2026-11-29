@@ -13,5 +13,4 @@ A small sprite pack for a lantern-carrying hero.
 
 - Art: Pixel Lantern Studio
 - Tiles: Pixel Lantern Studio
-- Vibolrotana Oum
-
+- JOY
